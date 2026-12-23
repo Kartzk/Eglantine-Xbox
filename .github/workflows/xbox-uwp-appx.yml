@@ -34,7 +34,7 @@ jobs:
 
           Write-Host "Downloading official Khronos glslang release for Windows x64..."
           try {
-            Invoke-WebRequest -Uri "https://github.com/KhronosGroup/glslang/releases/download/main-tot/glslang-master-windows-x64-Release.zip -OutFile $zipPath -UseBasicParsing
+            Invoke-WebRequest -Uri "https://github.com/KhronosGroup/glslang/releases/download/main-tot/glslang-master-windows-x64-Release.zip" -OutFile $zipPath -UseBasicParsing
           } catch {
             Write-Host "Fallback: querying latest KhronosGroup/glslang release via GitHub API..."
             $releases = Invoke-RestMethod -Uri "https://api.github.com/repos/KhronosGroup/glslang/releases" -Headers @{ "User-Agent" = "GitHubActions" }
