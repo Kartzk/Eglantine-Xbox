@@ -34,6 +34,8 @@ else()
     add_executable(yuzu-cmd
         emu_window/emu_window_sdl3.cpp
         emu_window/emu_window_sdl3.h
+        ../xbox/nx2_uwp_bridge.cpp
+        ../xbox/nx2_uwp_bridge.h
         emu_window/emu_window_sdl3_null.cpp
         emu_window/emu_window_sdl3_null.h
         emu_window/emu_window_sdl3_vk.cpp
