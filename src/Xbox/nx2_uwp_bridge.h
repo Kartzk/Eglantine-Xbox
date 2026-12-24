@@ -41,7 +41,7 @@ bool IsRunning();
 // Resolves a folder path containing loose ExeFS files ('main' and 'main.npdm')
 std::string ResolveLooseExeFs(const std::string& folder_or_file_path);
 
-// Starts a headless NX2 kernel boot session on a background worker thread.
+// Starts a headless NX2 kernel boot session.
 // progress_callback is called whenever new log output is available.
 int RunLooseExeFsHeadless(const std::string& exefs_dir_path,
                          std::function<void(const std::string&)> log_callback = nullptr);
