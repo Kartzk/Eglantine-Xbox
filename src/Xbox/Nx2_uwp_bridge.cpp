@@ -13,7 +13,6 @@
 #include <thread>
 #include <windows.h>
 
-#include "common/logging/backend.h"
 #include "common/logging/log.h"
 #include "core/core.h"
 #include "core/frontend/emu_window.h"
