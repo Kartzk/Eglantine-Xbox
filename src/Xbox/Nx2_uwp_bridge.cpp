@@ -3,7 +3,7 @@
 // Eglantine (nx2 branch) Windows CLI to Xbox Dev Mode UWP Headless Bridge.
 
 #include "nx2_uwp_bridge.h"
-
+#include "core/frontend/applets/applet.h"
 #include <atomic>
 #include <chrono>
 #include <deque>
@@ -128,8 +128,9 @@ int RunLooseExeFsHeadless(const std::string& exefs_dir_path,
 
         auto headless_window = std::make_unique<EmuWindow_Xbox_Headless>();
         AppendLog("NX2-Boot", "Invoking Core::System::Load on Xbox runtime...");
-
-        const auto load_result = system.Load(*headless_window, boot_binary);
+Service::AM::FrontendAppletParameters load_parameters{
+    .applet_id = Service::AM::AppletId::Application,
+};
         if (load_result != Core::SystemResultStatus::Success) {
             AppendLog("NX2-Boot", "Load failed with status: " +
                       std::to_string(static_cast<int>(load_result)));
