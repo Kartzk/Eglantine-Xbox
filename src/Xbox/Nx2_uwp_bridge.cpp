@@ -15,6 +15,11 @@
 #include "core/core.h"
 #include "core/frontend/emu_window.h"
 #include "core/loader/loader.h"
+#include <cstddef>
+#include <functional>
+#include <memory>
+#include <string>
+#include <system_error>
 
 namespace Nx2Xbox {
 
