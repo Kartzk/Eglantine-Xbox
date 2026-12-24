@@ -123,7 +123,7 @@ int RunLooseExeFsHeadless(const std::string& exefs_dir_path,
     AppendLog("NX2-Boot", "Target Binary: " + boot_binary);
 
     try {
-        auto& system = Core::System::GetInstance();
+        Core::System system{};
         system.Initialize();
 
         auto headless_window = std::make_unique<EmuWindow_Xbox_Headless>();
