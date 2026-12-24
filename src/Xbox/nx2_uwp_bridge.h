@@ -4,8 +4,25 @@
 
 #pragma once
 
-#include <string>
+#include "nx2_uwp_bridge.h"
+
+#include <atomic>
+#include <chrono>
+#include <cstddef>
+#include <deque>
+#include <filesystem>
 #include <functional>
+#include <memory>
+#include <mutex>
+#include <sstream>
+#include <string>
+#include <system_error>
+#include <thread>
+#include <windows.h>
+
+#include "core/core.h"
+#include "core/frontend/emu_window.h"
+#include "core/loader/loader.h"
 
 namespace Nx2Xbox {
 
